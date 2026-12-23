@@ -1,9 +1,5 @@
-# T3S Token Masking + Training Pipeline
+# [ICML] Training-Trajectory-Aware Token Selection
 
-This repo provides a minimal workflow to:
-1) compute per-token confidence on two checkpoints,
-2) derive a token mask and write masked training data, and
-3) train on the masked dataset with **LLaMA-Factory**.
 
 ---
 
