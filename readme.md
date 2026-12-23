@@ -94,22 +94,5 @@ Run: bash t3_train.sh
 
 Training should load the dataset above and use `mask_input_id` / `mask_label_id` for the masked objective.
 
----
 
-## Notes / Common Issues
-
-* **Server not reachable:** if `before_sft.py` / `after_sft.py` fails, verify the sglang server is running and the endpoint config matches.
-* **Dataset format mismatch:** ensure the masked JSONL is ShareGPT-style with a top-level `messages` list, and includes `mask_input_id` and `mask_label_id`.
-* **Path issues:** keep file paths consistent across scripts and `dataset_info.json`.
-
----
-
-## Quick Checklist
-
-* [ ] sglang server started successfully (host/port correct)
-* [ ] `before_sft.py` produced confidence output
-* [ ] `after_sft.py` produced confidence output
-* [ ] `mask_data.py` produced masked JSONL with `messages/mask_input_id/mask_label_id`
-* [ ] added `"t3": {...}` to `dataset_info.json`
-* [ ] `bash t3_train.sh` runs without dataset loading errors
 
